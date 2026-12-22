@@ -1,0 +1,8 @@
+/.venv/
+__pycache__/
+.ipynb_checkpoints/
+/data/*
+!/data/README.md
+/results/tmp*/
+/results/notebook_*.csv
+/figures_notebook/
